@@ -15,7 +15,7 @@
 ## 🧭 Overview
 
 This repository contains the code and reproducibility scripts for the paper
-**"Evidence Monotonicity in Retrieval Scoring"**.
+**"More Evidence, Lower Scores: Evidence Monotonicity in Passage Retrieval"**.
 
 The paper studies a diagnostic question for inferential question answering:
 
