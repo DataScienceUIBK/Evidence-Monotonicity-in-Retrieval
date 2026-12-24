@@ -396,7 +396,7 @@ table:
 ## 📝 Citation
 
 If this repository supports your work, please cite the accompanying paper,
-**"Evidence Monotonicity in Retrieval Scoring"**, when it becomes available.
+**"More Evidence, Lower Scores: Evidence Monotonicity in Passage Retrieval"**, when it becomes available.
 
 ## 📄 License
 
