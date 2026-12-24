@@ -1,6 +1,6 @@
 <div align="center">
 
-# *Evidence Monotonicity in Retrieval Scoring*
+# *More Evidence, Lower Scores: Evidence Monotonicity in Passage Retrieval*
 
 [![Python](https://img.shields.io/badge/Python-3.11.9-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F)](LICENSE)
